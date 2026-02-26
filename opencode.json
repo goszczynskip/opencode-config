@@ -30,17 +30,23 @@
       "type": "remote",
       "url": "http://localhost:54321/mcp?features=development",
       "enabled": true
+    },
+    "granola": {
+      "type": "remote",
+      "url": "https://mcp.granola.ai/mcp",
+      "enabled": true
+    },
+  },
+  "agent": {
+    "plan": {
+      "permission": {
+        "bash": {
+
+
+
+
+        }
+      }
     }
   },
-  "permission": {
-    "figma_*": "deny",
-    "gh_grep_*": "deny",
-    "supabaseDocs_*": "deny",
-    "supabaseLocalDbReadOnly_*": "deny",
-    "supabaseLocalDbReadWrite_*": "deny",
-    "supabaseDevUtils_*": "deny"
-  },
-  "experimental": {
-    "disable_paste_summary": true
-  }
 }
