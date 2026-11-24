@@ -1,0 +1,5 @@
+{
+  "ignorePatterns": ["**/dist/**", "**/node_modules/**", "secrets/**", "service.json"],
+  "semi": false,
+  "sortPackageJson": false
+}

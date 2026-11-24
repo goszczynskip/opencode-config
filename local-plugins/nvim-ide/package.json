@@ -1,0 +1,27 @@
+{
+  "name": "nvim-ide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@9.2.0",
+  "exports": {
+    "./gui-experimental": "./dist/nvim-ide/gui-experimental.cjs"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && vite build",
+    "format": "cd ../.. && oxfmt --write '**/*.{json,jsonc,js,cjs,mjs,ts,tsx,cts,mts}'",
+    "format:check": "cd ../.. && oxfmt --check '**/*.{json,jsonc,js,cjs,mjs,ts,tsx,cts,mts}'",
+    "lint": "cd ../.. && oxlint",
+    "check": "pnpm run format:check && pnpm run lint && pnpm run build"
+  },
+  "devDependencies": {
+    "@opencode/plugin": "2.3.2",
+    "eslint-plugin-sonarjs": "4.2.2",
+    "oxfmt": "0.79.0",
+    "oxlint": "1.94.0",
+    "solid-js": "1.9.20",
+    "typescript": "5.9.3",
+    "vite": "7.3.8",
+    "vite-plugin-solid": "2.11.17"
+  }
+}

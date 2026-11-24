@@ -13,13 +13,20 @@ This configuration extends opencode with specialized agents, commands, and tools
    cp -r /path/to/this/repo ~/.config/opencode
    ```
 
-2. **Install dependencies**:
+2. **Install and build the Desktop IDE plugin**:
    ```bash
-   cd ~/.config/opencode
+   cd ~/.config/opencode/local-plugins/nvim-ide
    pnpm install
+   pnpm run build
    ```
 
-4. **Restart opencode** to load the new configuration.
+   In an OpenCode Desktop session, use **+ → IDE** to open Neovim in the built-in terminal.
+
+### Configuration checks
+
+From `local-plugins/nvim-ide`, run `pnpm run format` to format configuration
+and source files, or `pnpm run check` to verify formatting, lint the code
+(including a cognitive complexity limit of 8), and rebuild the plugin.
 
 ## Components
 

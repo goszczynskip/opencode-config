@@ -1,0 +1,7 @@
+{
+  "jsPlugins": ["./local-plugins/nvim-ide/node_modules/eslint-plugin-sonarjs"],
+  "ignorePatterns": ["**/dist/**", "**/node_modules/**", "secrets/**"],
+  "rules": {
+    "sonarjs/cognitive-complexity": ["error", 8]
+  }
+}
