@@ -7,6 +7,13 @@
       "sourceType": "github",
       "skillPath": "skills/gh-stack/SKILL.md",
       "computedHash": "4ff26e30a0103af77552e5eebbabfbf80734fd23b1485f0c513a0b35a3126613"
+    },
+    "write-readme": {
+      "source": "goszczynskip/agent-skills",
+      "commit": "18af97e954a7bd73d5a2cd2d0c914ad3131f888c",
+      "sourceType": "github",
+      "skillPath": "skills/write-readme/SKILL.md",
+      "computedHash": "bf6b89973c068ac8249917b57d23d3e905afcb67a1bb6d8bd2b1f8536a1cc73f"
     }
   }
 }
