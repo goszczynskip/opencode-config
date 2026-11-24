@@ -30,4 +30,4 @@ From the Desktop plugin directory, run `pnpm run check`.
 
 ## License
 
-See [LICENSE](LICENSE).
+Licensed under [GPL-3.0](LICENSE).

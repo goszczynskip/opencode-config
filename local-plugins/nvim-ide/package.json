@@ -2,6 +2,7 @@
   "name": "nvim-ide",
   "version": "1.0.0",
   "private": true,
+  "license": "GPL-3.0-only",
   "type": "module",
   "packageManager": "pnpm@9.2.0",
   "exports": {
