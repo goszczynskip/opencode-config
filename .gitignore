@@ -83,3 +83,13 @@ jspm_packages/
 
 # TernJS port file
 .tern-port
+
+# Local OpenCode secrets
+secrets/
+/service.json
+
+# Local OpenCode plugin state
+/tui-preferences.jsonc
+
+# External skills restored from skills-lock.json
+/.agents/skills/

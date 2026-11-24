@@ -2,54 +2,19 @@
   "$schema": "https://opencode.ai/config.json",
 
   "plugins": ["./local-plugins/nvim-ide/dist/nvim-ide"],
+  "skills": ["~/.config/opencode/.agents/skills"],
 
   "mcp": {
-    "figma": {
-      "type": "remote",
-      "url": "http://localhost:3845/mcp",
-      "enabled": true
-    },
-    "gh_grep": {
-      "type": "remote",
-      "url": "https://mcp.grep.app",
-      "enabled": true
-    },
-    "supabaseDocs": {
-      "type": "remote",
-      "url": "http://localhost:54321/mcp?features=docs",
-      "enabled": true
-    },
-    "supabaseLocalDbReadOnly": {
-      "type": "remote",
-      "url": "http://localhost:54321/mcp?read_only=true&features=database",
-      "enabled": true
-    },
-    "supabaseLocalDbReadWrite": {
-      "type": "remote",
-      "url": "http://localhost:54321/mcp?read_only=false&features=database",
-      "enabled": true
-    },
-    "supabaseDevUtils": {
-      "type": "remote",
-      "url": "http://localhost:54321/mcp?features=development",
-      "enabled": true
-    },
-    "granola": {
-      "type": "remote",
-      "url": "https://mcp.granola.ai/mcp",
-      "enabled": true
-    },
-  },
-  "agent": {
-    "plan": {
-      "permission": {
-        "bash": {
-
-
-
-
+    "servers": {
+      "browse": {
+        "type": "local",
+        "command": ["{env:HOME}/.local/bin/browse", "mcp"],
+        "cwd": "~",
+        "pool": true,
+        "environment": {
+          "OPENCODE_BROWSER_RUNTIME": "auto-update"
         }
       }
     }
-  },
+  }
 }
