@@ -13,6 +13,8 @@ Personal configuration for [OpenCode](https://opencode.ai).
    pnpm run build
    ```
 
+   In the IDE, `<Space>ol` quotes the current line, or the selection in Visual mode, into the session's prompt and opens the quote's comment editor. `<Space>of` attaches the current file. This needs the `opencode-tui.nvim` plugin from the Neovim config.
+
 3. Restore external skills from [the lockfile](skills-lock.json):
 
    ```sh
